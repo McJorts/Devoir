@@ -1,13 +1,13 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="uYtUbCot_IlULrv3qn95">
-    <mxGraphModel dx="2054" dy="1139" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1580" dy="880" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="BdyK0oqARtiKerQPyLqC-5" edge="1" parent="1" source="kr3KraD6ZvUKiGRtHWmD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" target="BdyK0oqARtiKerQPyLqC-7">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="140" y="640" />
+              <mxPoint x="140" y="650" />
             </Array>
             <mxPoint x="140" y="650" as="targetPoint" />
           </mxGeometry>
@@ -21,7 +21,7 @@
         <mxCell id="kr3KraD6ZvUKiGRtHWmD-16" edge="1" parent="1" source="Fpl0dtBBC-Xi74FqTeZc-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" target="kr3KraD6ZvUKiGRtHWmD-15">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="cpha8YHsVeHuHfeYJABq-40" edge="1" parent="1" source="Fpl0dtBBC-Xi74FqTeZc-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;startArrow=classic;startFill=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="cpha8YHsVeHuHfeYJABq-35">
+        <mxCell id="cpha8YHsVeHuHfeYJABq-40" edge="1" parent="1" source="Fpl0dtBBC-Xi74FqTeZc-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;startArrow=classic;startFill=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;endArrow=classic;endFill=1;" target="cpha8YHsVeHuHfeYJABq-35">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="672.5" y="555" />
@@ -163,11 +163,11 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="kr3KraD6ZvUKiGRtHWmD-45" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="-0.525" as="geometry">
             <Array as="points">
               <mxPoint x="960" y="690" />
             </Array>
-            <mxPoint x="550" y="690" as="sourcePoint" />
+            <mxPoint x="760" y="690" as="sourcePoint" />
             <mxPoint x="1160" y="690" as="targetPoint" />
           </mxGeometry>
         </mxCell>
@@ -215,13 +215,7 @@
         <mxCell id="cpha8YHsVeHuHfeYJABq-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Écran d&#39;affichage LCD" vertex="1">
           <mxGeometry height="60" width="160" x="990" y="430" as="geometry" />
         </mxCell>
-        <mxCell id="cpha8YHsVeHuHfeYJABq-38" edge="1" parent="1" source="cpha8YHsVeHuHfeYJABq-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="cpha8YHsVeHuHfeYJABq-3">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="cpha8YHsVeHuHfeYJABq-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Contrôle de volume&amp;nbsp;potentiomètre " vertex="1">
-          <mxGeometry height="60" width="160" x="980" y="620" as="geometry" />
-        </mxCell>
-        <mxCell id="cpha8YHsVeHuHfeYJABq-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Haut-parleurs&lt;/div&gt;" vertex="1">
+        <mxCell id="cpha8YHsVeHuHfeYJABq-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Écouteur" vertex="1">
           <mxGeometry height="60" width="160" x="1190" y="540" as="geometry" />
         </mxCell>
         <mxCell id="cpha8YHsVeHuHfeYJABq-26" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;strokeColor=default;dashed=1;" value="&amp;nbsp;PCB&amp;nbsp;&lt;div&gt;écran d&#39;affichage&lt;/div&gt;" vertex="1">
@@ -258,17 +252,8 @@
         <mxCell id="cpha8YHsVeHuHfeYJABq-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Touches méchaniques&amp;nbsp;&lt;font&gt;&lt;span style=&quot;font-family: roboto, helvetica, sans-serif; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;« Hot swappable&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;font-family: roboto, helvetica, sans-serif; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;&amp;nbsp;»&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&amp;nbsp;" vertex="1">
           <mxGeometry height="60" width="160" x="260" y="355" as="geometry" />
         </mxCell>
-        <mxCell id="cpha8YHsVeHuHfeYJABq-36" edge="1" parent="1" source="cpha8YHsVeHuHfeYJABq-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="cpha8YHsVeHuHfeYJABq-3" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="cpha8YHsVeHuHfeYJABq-42" edge="1" parent="1" source="cpha8YHsVeHuHfeYJABq-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="cpha8YHsVeHuHfeYJABq-41" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="cpha8YHsVeHuHfeYJABq-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: start;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Microcontrôleur amplificateur&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="160" x="780" y="540" as="geometry" />
-        </mxCell>
-        <mxCell id="cpha8YHsVeHuHfeYJABq-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="LED Blanche" vertex="1">
-          <mxGeometry height="60" width="160" x="780" y="620" as="geometry" />
         </mxCell>
         <mxCell id="cpha8YHsVeHuHfeYJABq-43" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" target="cpha8YHsVeHuHfeYJABq-25" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -299,21 +284,16 @@
         <mxCell id="BdyK0oqARtiKerQPyLqC-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Buck + LDO (9V à 3.3V)" vertex="1">
           <mxGeometry height="60" width="160" x="260" y="263" as="geometry" />
         </mxCell>
-        <mxCell id="BdyK0oqARtiKerQPyLqC-10" edge="1" parent="1" source="BdyK0oqARtiKerQPyLqC-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="cpha8YHsVeHuHfeYJABq-35">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="770" y="640" />
-              <mxPoint x="770" y="570" />
-            </Array>
-          </mxGeometry>
+        <mxCell id="oK0cv8MCs5gVS1tTdkjC-2" edge="1" parent="1" source="BdyK0oqARtiKerQPyLqC-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="cpha8YHsVeHuHfeYJABq-3" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="BdyK0oqARtiKerQPyLqC-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Communication&amp;nbsp;&lt;font&gt;&lt;span style=&quot;font-family: roboto, helvetica, sans-serif; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;«&amp;nbsp;&lt;/span&gt;&lt;/font&gt;Bluetooth&lt;span style=&quot;font-family: roboto, helvetica, sans-serif; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;&amp;nbsp;»&lt;/font&gt;&lt;/span&gt;" vertex="1">
-          <mxGeometry height="60" width="160" x="580" y="610" as="geometry" />
+          <mxGeometry height="60" width="160" x="980" y="620" as="geometry" />
         </mxCell>
         <mxCell id="BdyK0oqARtiKerQPyLqC-9" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="550" y="690" as="sourcePoint" />
-            <mxPoint x="550" y="590" as="targetPoint" />
+            <mxPoint x="760" y="690" as="sourcePoint" />
+            <mxPoint x="760" y="590" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
